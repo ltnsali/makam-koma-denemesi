@@ -1,0 +1,721 @@
+﻿ses,test,grup,bicim,dogru,cevap
+oktav_00,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_00,ayni_mi_farkli_mi,oktav,2,farklı,aynı
+oktav_00,hangisi_tiz,oktav,1,ikinci,ikinci
+oktav_00,hangisi_tiz,oktav,2,ikinci,cevap yok
+oktav_01,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_01,ayni_mi_farkli_mi,oktav,2,farklı,farklı
+oktav_01,hangisi_tiz,oktav,1,ikinci,ikinci
+oktav_01,hangisi_tiz,oktav,2,ikinci,ikinci
+oktav_02,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_02,ayni_mi_farkli_mi,oktav,2,farklı,aynı
+oktav_02,hangisi_tiz,oktav,1,birinci,ikinci
+oktav_02,hangisi_tiz,oktav,2,birinci,cevap yok
+oktav_03,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_03,ayni_mi_farkli_mi,oktav,2,farklı,farklı
+oktav_03,hangisi_tiz,oktav,1,birinci,ikinci
+oktav_03,hangisi_tiz,oktav,2,birinci,ikinci
+oktav_04,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_04,ayni_mi_farkli_mi,oktav,2,farklı,farklı
+oktav_04,hangisi_tiz,oktav,1,ikinci,ikinci
+oktav_04,hangisi_tiz,oktav,2,ikinci,ikinci
+oktav_05,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_05,ayni_mi_farkli_mi,oktav,2,farklı,aynı
+oktav_05,hangisi_tiz,oktav,1,birinci,ikinci
+oktav_05,hangisi_tiz,oktav,2,birinci,cevap yok
+oktav_06,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_06,ayni_mi_farkli_mi,oktav,2,farklı,farklı
+oktav_06,hangisi_tiz,oktav,1,birinci,ikinci
+oktav_06,hangisi_tiz,oktav,2,birinci,ikinci
+oktav_07,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_07,ayni_mi_farkli_mi,oktav,2,farklı,aynı
+oktav_07,hangisi_tiz,oktav,1,ikinci,ikinci
+oktav_07,hangisi_tiz,oktav,2,ikinci,cevap yok
+oktav_08,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_08,ayni_mi_farkli_mi,oktav,2,farklı,aynı
+oktav_08,hangisi_tiz,oktav,1,birinci,ikinci
+oktav_08,hangisi_tiz,oktav,2,birinci,cevap yok
+oktav_09,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_09,ayni_mi_farkli_mi,oktav,2,farklı,farklı
+oktav_09,hangisi_tiz,oktav,1,birinci,ikinci
+oktav_09,hangisi_tiz,oktav,2,birinci,ikinci
+oktav_10,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_10,ayni_mi_farkli_mi,oktav,2,farklı,aynı
+oktav_10,hangisi_tiz,oktav,1,ikinci,ikinci
+oktav_10,hangisi_tiz,oktav,2,ikinci,cevap yok
+oktav_11,ayni_mi_farkli_mi,oktav,1,farklı,aynı
+oktav_11,ayni_mi_farkli_mi,oktav,2,farklı,farklı
+oktav_11,hangisi_tiz,oktav,1,ikinci,ikinci
+oktav_11,hangisi_tiz,oktav,2,ikinci,ikinci
+oktav_12,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_12,ayni_mi_farkli_mi,oktav,2,farklı,farklı
+oktav_12,hangisi_tiz,oktav,1,birinci,ikinci
+oktav_12,hangisi_tiz,oktav,2,birinci,ikinci
+oktav_13,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_13,ayni_mi_farkli_mi,oktav,2,farklı,aynı
+oktav_13,hangisi_tiz,oktav,1,ikinci,ikinci
+oktav_13,hangisi_tiz,oktav,2,ikinci,cevap yok
+oktav_14,ayni_mi_farkli_mi,oktav,1,farklı,aynı
+oktav_14,ayni_mi_farkli_mi,oktav,2,farklı,farklı
+oktav_14,hangisi_tiz,oktav,1,ikinci,ikinci
+oktav_14,hangisi_tiz,oktav,2,ikinci,ikinci
+oktav_15,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_15,ayni_mi_farkli_mi,oktav,2,farklı,aynı
+oktav_15,hangisi_tiz,oktav,1,birinci,ikinci
+oktav_15,hangisi_tiz,oktav,2,birinci,cevap yok
+oktav_16,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_16,ayni_mi_farkli_mi,oktav,2,farklı,aynı
+oktav_16,hangisi_tiz,oktav,1,ikinci,ikinci
+oktav_16,hangisi_tiz,oktav,2,ikinci,ikinci
+oktav_17,ayni_mi_farkli_mi,oktav,1,farklı,aynı
+oktav_17,ayni_mi_farkli_mi,oktav,2,farklı,farklı
+oktav_17,hangisi_tiz,oktav,1,ikinci,ikinci
+oktav_17,hangisi_tiz,oktav,2,ikinci,ikinci
+oktav_18,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_18,ayni_mi_farkli_mi,oktav,2,farklı,aynı
+oktav_18,hangisi_tiz,oktav,1,birinci,ikinci
+oktav_18,hangisi_tiz,oktav,2,birinci,ikinci
+oktav_19,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_19,ayni_mi_farkli_mi,oktav,2,farklı,farklı
+oktav_19,hangisi_tiz,oktav,1,birinci,ikinci
+oktav_19,hangisi_tiz,oktav,2,birinci,ikinci
+oktav_20,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_20,ayni_mi_farkli_mi,oktav,2,farklı,farklı
+oktav_20,hangisi_tiz,oktav,1,ikinci,ikinci
+oktav_20,hangisi_tiz,oktav,2,ikinci,ikinci
+oktav_21,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_21,ayni_mi_farkli_mi,oktav,2,farklı,aynı
+oktav_21,hangisi_tiz,oktav,1,birinci,ikinci
+oktav_21,hangisi_tiz,oktav,2,birinci,cevap yok
+oktav_22,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_22,ayni_mi_farkli_mi,oktav,2,farklı,farklı
+oktav_22,hangisi_tiz,oktav,1,birinci,ikinci
+oktav_22,hangisi_tiz,oktav,2,birinci,ikinci
+oktav_23,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_23,ayni_mi_farkli_mi,oktav,2,farklı,aynı
+oktav_23,hangisi_tiz,oktav,1,ikinci,ikinci
+oktav_23,hangisi_tiz,oktav,2,ikinci,cevap yok
+oktav_24,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_24,ayni_mi_farkli_mi,oktav,2,farklı,aynı
+oktav_24,hangisi_tiz,oktav,1,birinci,ikinci
+oktav_24,hangisi_tiz,oktav,2,birinci,cevap yok
+oktav_25,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_25,ayni_mi_farkli_mi,oktav,2,farklı,farklı
+oktav_25,hangisi_tiz,oktav,1,birinci,ikinci
+oktav_25,hangisi_tiz,oktav,2,birinci,ikinci
+oktav_26,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_26,ayni_mi_farkli_mi,oktav,2,farklı,aynı
+oktav_26,hangisi_tiz,oktav,1,ikinci,ikinci
+oktav_26,hangisi_tiz,oktav,2,ikinci,cevap yok
+oktav_27,ayni_mi_farkli_mi,oktav,1,farklı,aynı
+oktav_27,ayni_mi_farkli_mi,oktav,2,farklı,farklı
+oktav_27,hangisi_tiz,oktav,1,ikinci,ikinci
+oktav_27,hangisi_tiz,oktav,2,ikinci,ikinci
+oktav_28,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_28,ayni_mi_farkli_mi,oktav,2,farklı,farklı
+oktav_28,hangisi_tiz,oktav,1,birinci,ikinci
+oktav_28,hangisi_tiz,oktav,2,birinci,ikinci
+oktav_29,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_29,ayni_mi_farkli_mi,oktav,2,farklı,aynı
+oktav_29,hangisi_tiz,oktav,1,ikinci,ikinci
+oktav_29,hangisi_tiz,oktav,2,ikinci,cevap yok
+oktav_30,ayni_mi_farkli_mi,oktav,1,farklı,aynı
+oktav_30,ayni_mi_farkli_mi,oktav,2,farklı,farklı
+oktav_30,hangisi_tiz,oktav,1,ikinci,ikinci
+oktav_30,hangisi_tiz,oktav,2,ikinci,ikinci
+oktav_31,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_31,ayni_mi_farkli_mi,oktav,2,farklı,aynı
+oktav_31,hangisi_tiz,oktav,1,birinci,ikinci
+oktav_31,hangisi_tiz,oktav,2,birinci,cevap yok
+oktav_32,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_32,ayni_mi_farkli_mi,oktav,2,farklı,aynı
+oktav_32,hangisi_tiz,oktav,1,ikinci,ikinci
+oktav_32,hangisi_tiz,oktav,2,ikinci,cevap yok
+oktav_33,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_33,ayni_mi_farkli_mi,oktav,2,farklı,farklı
+oktav_33,hangisi_tiz,oktav,1,ikinci,ikinci
+oktav_33,hangisi_tiz,oktav,2,ikinci,ikinci
+oktav_34,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_34,ayni_mi_farkli_mi,oktav,2,farklı,aynı
+oktav_34,hangisi_tiz,oktav,1,birinci,ikinci
+oktav_34,hangisi_tiz,oktav,2,birinci,cevap yok
+oktav_35,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_35,ayni_mi_farkli_mi,oktav,2,farklı,farklı
+oktav_35,hangisi_tiz,oktav,1,birinci,ikinci
+oktav_35,hangisi_tiz,oktav,2,birinci,ikinci
+oktav_36,ayni_mi_farkli_mi,oktav,1,farklı,aynı
+oktav_36,ayni_mi_farkli_mi,oktav,2,farklı,farklı
+oktav_36,hangisi_tiz,oktav,1,ikinci,ikinci
+oktav_36,hangisi_tiz,oktav,2,ikinci,ikinci
+oktav_37,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_37,ayni_mi_farkli_mi,oktav,2,farklı,aynı
+oktav_37,hangisi_tiz,oktav,1,birinci,ikinci
+oktav_37,hangisi_tiz,oktav,2,birinci,ikinci
+oktav_38,ayni_mi_farkli_mi,oktav,1,farklı,aynı
+oktav_38,ayni_mi_farkli_mi,oktav,2,farklı,farklı
+oktav_38,hangisi_tiz,oktav,1,birinci,ikinci
+oktav_38,hangisi_tiz,oktav,2,birinci,ikinci
+oktav_39,ayni_mi_farkli_mi,oktav,1,farklı,farklı
+oktav_39,ayni_mi_farkli_mi,oktav,2,farklı,aynı
+oktav_39,hangisi_tiz,oktav,1,ikinci,ikinci
+oktav_39,hangisi_tiz,oktav,2,ikinci,cevap yok
+yarim_ses_00,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_00,ayni_mi_farkli_mi,yarim_ses,2,farklı,aynı
+yarim_ses_00,hangisi_tiz,yarim_ses,1,ikinci,ikinci
+yarim_ses_00,hangisi_tiz,yarim_ses,2,ikinci,cevap yok
+yarim_ses_01,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_01,ayni_mi_farkli_mi,yarim_ses,2,farklı,farklı
+yarim_ses_01,hangisi_tiz,yarim_ses,1,ikinci,ikinci
+yarim_ses_01,hangisi_tiz,yarim_ses,2,ikinci,ikinci
+yarim_ses_02,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_02,ayni_mi_farkli_mi,yarim_ses,2,farklı,aynı
+yarim_ses_02,hangisi_tiz,yarim_ses,1,birinci,ikinci
+yarim_ses_02,hangisi_tiz,yarim_ses,2,birinci,cevap yok
+yarim_ses_03,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_03,ayni_mi_farkli_mi,yarim_ses,2,farklı,farklı
+yarim_ses_03,hangisi_tiz,yarim_ses,1,birinci,ikinci
+yarim_ses_03,hangisi_tiz,yarim_ses,2,birinci,ikinci
+yarim_ses_04,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_04,ayni_mi_farkli_mi,yarim_ses,2,farklı,farklı
+yarim_ses_04,hangisi_tiz,yarim_ses,1,ikinci,ikinci
+yarim_ses_04,hangisi_tiz,yarim_ses,2,ikinci,ikinci
+yarim_ses_05,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_05,ayni_mi_farkli_mi,yarim_ses,2,farklı,aynı
+yarim_ses_05,hangisi_tiz,yarim_ses,1,birinci,ikinci
+yarim_ses_05,hangisi_tiz,yarim_ses,2,birinci,cevap yok
+yarim_ses_06,ayni_mi_farkli_mi,yarim_ses,1,farklı,aynı
+yarim_ses_06,ayni_mi_farkli_mi,yarim_ses,2,farklı,farklı
+yarim_ses_06,hangisi_tiz,yarim_ses,1,birinci,ikinci
+yarim_ses_06,hangisi_tiz,yarim_ses,2,birinci,ikinci
+yarim_ses_07,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_07,ayni_mi_farkli_mi,yarim_ses,2,farklı,aynı
+yarim_ses_07,hangisi_tiz,yarim_ses,1,ikinci,ikinci
+yarim_ses_07,hangisi_tiz,yarim_ses,2,ikinci,cevap yok
+yarim_ses_08,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_08,ayni_mi_farkli_mi,yarim_ses,2,farklı,aynı
+yarim_ses_08,hangisi_tiz,yarim_ses,1,birinci,ikinci
+yarim_ses_08,hangisi_tiz,yarim_ses,2,birinci,cevap yok
+yarim_ses_09,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_09,ayni_mi_farkli_mi,yarim_ses,2,farklı,farklı
+yarim_ses_09,hangisi_tiz,yarim_ses,1,birinci,ikinci
+yarim_ses_09,hangisi_tiz,yarim_ses,2,birinci,ikinci
+yarim_ses_10,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_10,ayni_mi_farkli_mi,yarim_ses,2,farklı,aynı
+yarim_ses_10,hangisi_tiz,yarim_ses,1,ikinci,ikinci
+yarim_ses_10,hangisi_tiz,yarim_ses,2,ikinci,cevap yok
+yarim_ses_11,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_11,ayni_mi_farkli_mi,yarim_ses,2,farklı,farklı
+yarim_ses_11,hangisi_tiz,yarim_ses,1,ikinci,ikinci
+yarim_ses_11,hangisi_tiz,yarim_ses,2,ikinci,ikinci
+yarim_ses_12,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_12,ayni_mi_farkli_mi,yarim_ses,2,farklı,farklı
+yarim_ses_12,hangisi_tiz,yarim_ses,1,birinci,ikinci
+yarim_ses_12,hangisi_tiz,yarim_ses,2,birinci,ikinci
+yarim_ses_13,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_13,ayni_mi_farkli_mi,yarim_ses,2,farklı,aynı
+yarim_ses_13,hangisi_tiz,yarim_ses,1,ikinci,ikinci
+yarim_ses_13,hangisi_tiz,yarim_ses,2,ikinci,ikinci
+yarim_ses_14,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_14,ayni_mi_farkli_mi,yarim_ses,2,farklı,farklı
+yarim_ses_14,hangisi_tiz,yarim_ses,1,ikinci,ikinci
+yarim_ses_14,hangisi_tiz,yarim_ses,2,ikinci,ikinci
+yarim_ses_15,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_15,ayni_mi_farkli_mi,yarim_ses,2,farklı,aynı
+yarim_ses_15,hangisi_tiz,yarim_ses,1,birinci,ikinci
+yarim_ses_15,hangisi_tiz,yarim_ses,2,birinci,cevap yok
+yarim_ses_16,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_16,ayni_mi_farkli_mi,yarim_ses,2,farklı,aynı
+yarim_ses_16,hangisi_tiz,yarim_ses,1,ikinci,ikinci
+yarim_ses_16,hangisi_tiz,yarim_ses,2,ikinci,cevap yok
+yarim_ses_17,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_17,ayni_mi_farkli_mi,yarim_ses,2,farklı,farklı
+yarim_ses_17,hangisi_tiz,yarim_ses,1,ikinci,ikinci
+yarim_ses_17,hangisi_tiz,yarim_ses,2,ikinci,ikinci
+yarim_ses_18,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_18,ayni_mi_farkli_mi,yarim_ses,2,farklı,aynı
+yarim_ses_18,hangisi_tiz,yarim_ses,1,birinci,ikinci
+yarim_ses_18,hangisi_tiz,yarim_ses,2,birinci,cevap yok
+yarim_ses_19,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_19,ayni_mi_farkli_mi,yarim_ses,2,farklı,farklı
+yarim_ses_19,hangisi_tiz,yarim_ses,1,birinci,ikinci
+yarim_ses_19,hangisi_tiz,yarim_ses,2,birinci,ikinci
+yarim_ses_20,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_20,ayni_mi_farkli_mi,yarim_ses,2,farklı,farklı
+yarim_ses_20,hangisi_tiz,yarim_ses,1,ikinci,ikinci
+yarim_ses_20,hangisi_tiz,yarim_ses,2,ikinci,ikinci
+yarim_ses_21,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_21,ayni_mi_farkli_mi,yarim_ses,2,farklı,aynı
+yarim_ses_21,hangisi_tiz,yarim_ses,1,birinci,ikinci
+yarim_ses_21,hangisi_tiz,yarim_ses,2,birinci,cevap yok
+yarim_ses_22,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_22,ayni_mi_farkli_mi,yarim_ses,2,farklı,farklı
+yarim_ses_22,hangisi_tiz,yarim_ses,1,birinci,ikinci
+yarim_ses_22,hangisi_tiz,yarim_ses,2,birinci,ikinci
+yarim_ses_23,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_23,ayni_mi_farkli_mi,yarim_ses,2,farklı,aynı
+yarim_ses_23,hangisi_tiz,yarim_ses,1,ikinci,ikinci
+yarim_ses_23,hangisi_tiz,yarim_ses,2,ikinci,cevap yok
+yarim_ses_24,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_24,ayni_mi_farkli_mi,yarim_ses,2,farklı,aynı
+yarim_ses_24,hangisi_tiz,yarim_ses,1,birinci,ikinci
+yarim_ses_24,hangisi_tiz,yarim_ses,2,birinci,cevap yok
+yarim_ses_25,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_25,ayni_mi_farkli_mi,yarim_ses,2,farklı,farklı
+yarim_ses_25,hangisi_tiz,yarim_ses,1,birinci,ikinci
+yarim_ses_25,hangisi_tiz,yarim_ses,2,birinci,ikinci
+yarim_ses_26,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_26,ayni_mi_farkli_mi,yarim_ses,2,farklı,aynı
+yarim_ses_26,hangisi_tiz,yarim_ses,1,ikinci,ikinci
+yarim_ses_26,hangisi_tiz,yarim_ses,2,ikinci,cevap yok
+yarim_ses_27,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_27,ayni_mi_farkli_mi,yarim_ses,2,farklı,farklı
+yarim_ses_27,hangisi_tiz,yarim_ses,1,ikinci,ikinci
+yarim_ses_27,hangisi_tiz,yarim_ses,2,ikinci,ikinci
+yarim_ses_28,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_28,ayni_mi_farkli_mi,yarim_ses,2,farklı,farklı
+yarim_ses_28,hangisi_tiz,yarim_ses,1,birinci,ikinci
+yarim_ses_28,hangisi_tiz,yarim_ses,2,birinci,ikinci
+yarim_ses_29,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_29,ayni_mi_farkli_mi,yarim_ses,2,farklı,aynı
+yarim_ses_29,hangisi_tiz,yarim_ses,1,ikinci,ikinci
+yarim_ses_29,hangisi_tiz,yarim_ses,2,ikinci,cevap yok
+yarim_ses_30,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_30,ayni_mi_farkli_mi,yarim_ses,2,farklı,farklı
+yarim_ses_30,hangisi_tiz,yarim_ses,1,ikinci,ikinci
+yarim_ses_30,hangisi_tiz,yarim_ses,2,ikinci,ikinci
+yarim_ses_31,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_31,ayni_mi_farkli_mi,yarim_ses,2,farklı,aynı
+yarim_ses_31,hangisi_tiz,yarim_ses,1,birinci,ikinci
+yarim_ses_31,hangisi_tiz,yarim_ses,2,birinci,cevap yok
+yarim_ses_32,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_32,ayni_mi_farkli_mi,yarim_ses,2,farklı,aynı
+yarim_ses_32,hangisi_tiz,yarim_ses,1,ikinci,ikinci
+yarim_ses_32,hangisi_tiz,yarim_ses,2,ikinci,cevap yok
+yarim_ses_33,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_33,ayni_mi_farkli_mi,yarim_ses,2,farklı,farklı
+yarim_ses_33,hangisi_tiz,yarim_ses,1,ikinci,ikinci
+yarim_ses_33,hangisi_tiz,yarim_ses,2,ikinci,ikinci
+yarim_ses_34,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_34,ayni_mi_farkli_mi,yarim_ses,2,farklı,aynı
+yarim_ses_34,hangisi_tiz,yarim_ses,1,birinci,ikinci
+yarim_ses_34,hangisi_tiz,yarim_ses,2,birinci,cevap yok
+yarim_ses_35,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_35,ayni_mi_farkli_mi,yarim_ses,2,farklı,farklı
+yarim_ses_35,hangisi_tiz,yarim_ses,1,birinci,ikinci
+yarim_ses_35,hangisi_tiz,yarim_ses,2,birinci,ikinci
+yarim_ses_36,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_36,ayni_mi_farkli_mi,yarim_ses,2,farklı,farklı
+yarim_ses_36,hangisi_tiz,yarim_ses,1,ikinci,ikinci
+yarim_ses_36,hangisi_tiz,yarim_ses,2,ikinci,ikinci
+yarim_ses_37,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_37,ayni_mi_farkli_mi,yarim_ses,2,farklı,aynı
+yarim_ses_37,hangisi_tiz,yarim_ses,1,birinci,ikinci
+yarim_ses_37,hangisi_tiz,yarim_ses,2,birinci,cevap yok
+yarim_ses_38,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_38,ayni_mi_farkli_mi,yarim_ses,2,farklı,farklı
+yarim_ses_38,hangisi_tiz,yarim_ses,1,birinci,ikinci
+yarim_ses_38,hangisi_tiz,yarim_ses,2,birinci,ikinci
+yarim_ses_39,ayni_mi_farkli_mi,yarim_ses,1,farklı,farklı
+yarim_ses_39,ayni_mi_farkli_mi,yarim_ses,2,farklı,aynı
+yarim_ses_39,hangisi_tiz,yarim_ses,1,ikinci,ikinci
+yarim_ses_39,hangisi_tiz,yarim_ses,2,ikinci,cevap yok
+2_koma_00,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_00,ayni_mi_farkli_mi,2_koma,2,farklı,aynı
+2_koma_00,hangisi_tiz,2_koma,1,ikinci,ikinci
+2_koma_00,hangisi_tiz,2_koma,2,ikinci,cevap yok
+2_koma_01,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_01,ayni_mi_farkli_mi,2_koma,2,farklı,farklı
+2_koma_01,hangisi_tiz,2_koma,1,ikinci,ikinci
+2_koma_01,hangisi_tiz,2_koma,2,ikinci,ikinci
+2_koma_02,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_02,ayni_mi_farkli_mi,2_koma,2,farklı,aynı
+2_koma_02,hangisi_tiz,2_koma,1,birinci,ikinci
+2_koma_02,hangisi_tiz,2_koma,2,birinci,cevap yok
+2_koma_03,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_03,ayni_mi_farkli_mi,2_koma,2,farklı,farklı
+2_koma_03,hangisi_tiz,2_koma,1,birinci,ikinci
+2_koma_03,hangisi_tiz,2_koma,2,birinci,ikinci
+2_koma_04,ayni_mi_farkli_mi,2_koma,1,farklı,aynı
+2_koma_04,ayni_mi_farkli_mi,2_koma,2,farklı,farklı
+2_koma_04,hangisi_tiz,2_koma,1,ikinci,ikinci
+2_koma_04,hangisi_tiz,2_koma,2,ikinci,ikinci
+2_koma_05,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_05,ayni_mi_farkli_mi,2_koma,2,farklı,aynı
+2_koma_05,hangisi_tiz,2_koma,1,birinci,ikinci
+2_koma_05,hangisi_tiz,2_koma,2,birinci,cevap yok
+2_koma_06,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_06,ayni_mi_farkli_mi,2_koma,2,farklı,farklı
+2_koma_06,hangisi_tiz,2_koma,1,birinci,ikinci
+2_koma_06,hangisi_tiz,2_koma,2,birinci,ikinci
+2_koma_07,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_07,ayni_mi_farkli_mi,2_koma,2,farklı,aynı
+2_koma_07,hangisi_tiz,2_koma,1,ikinci,ikinci
+2_koma_07,hangisi_tiz,2_koma,2,ikinci,cevap yok
+2_koma_08,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_08,ayni_mi_farkli_mi,2_koma,2,farklı,aynı
+2_koma_08,hangisi_tiz,2_koma,1,birinci,ikinci
+2_koma_08,hangisi_tiz,2_koma,2,birinci,cevap yok
+2_koma_09,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_09,ayni_mi_farkli_mi,2_koma,2,farklı,farklı
+2_koma_09,hangisi_tiz,2_koma,1,birinci,ikinci
+2_koma_09,hangisi_tiz,2_koma,2,birinci,ikinci
+2_koma_10,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_10,ayni_mi_farkli_mi,2_koma,2,farklı,aynı
+2_koma_10,hangisi_tiz,2_koma,1,ikinci,ikinci
+2_koma_10,hangisi_tiz,2_koma,2,ikinci,cevap yok
+2_koma_11,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_11,ayni_mi_farkli_mi,2_koma,2,farklı,farklı
+2_koma_11,hangisi_tiz,2_koma,1,ikinci,ikinci
+2_koma_11,hangisi_tiz,2_koma,2,ikinci,ikinci
+2_koma_12,ayni_mi_farkli_mi,2_koma,1,farklı,aynı
+2_koma_12,ayni_mi_farkli_mi,2_koma,2,farklı,farklı
+2_koma_12,hangisi_tiz,2_koma,1,birinci,ikinci
+2_koma_12,hangisi_tiz,2_koma,2,birinci,ikinci
+2_koma_13,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_13,ayni_mi_farkli_mi,2_koma,2,farklı,aynı
+2_koma_13,hangisi_tiz,2_koma,1,ikinci,ikinci
+2_koma_13,hangisi_tiz,2_koma,2,ikinci,cevap yok
+2_koma_14,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_14,ayni_mi_farkli_mi,2_koma,2,farklı,farklı
+2_koma_14,hangisi_tiz,2_koma,1,ikinci,ikinci
+2_koma_14,hangisi_tiz,2_koma,2,ikinci,ikinci
+2_koma_15,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_15,ayni_mi_farkli_mi,2_koma,2,farklı,aynı
+2_koma_15,hangisi_tiz,2_koma,1,birinci,ikinci
+2_koma_15,hangisi_tiz,2_koma,2,birinci,cevap yok
+2_koma_16,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_16,ayni_mi_farkli_mi,2_koma,2,farklı,aynı
+2_koma_16,hangisi_tiz,2_koma,1,ikinci,ikinci
+2_koma_16,hangisi_tiz,2_koma,2,ikinci,cevap yok
+2_koma_17,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_17,ayni_mi_farkli_mi,2_koma,2,farklı,farklı
+2_koma_17,hangisi_tiz,2_koma,1,ikinci,ikinci
+2_koma_17,hangisi_tiz,2_koma,2,ikinci,ikinci
+2_koma_18,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_18,ayni_mi_farkli_mi,2_koma,2,farklı,aynı
+2_koma_18,hangisi_tiz,2_koma,1,birinci,ikinci
+2_koma_18,hangisi_tiz,2_koma,2,birinci,cevap yok
+2_koma_19,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_19,ayni_mi_farkli_mi,2_koma,2,farklı,farklı
+2_koma_19,hangisi_tiz,2_koma,1,birinci,ikinci
+2_koma_19,hangisi_tiz,2_koma,2,birinci,ikinci
+2_koma_20,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_20,ayni_mi_farkli_mi,2_koma,2,farklı,farklı
+2_koma_20,hangisi_tiz,2_koma,1,ikinci,ikinci
+2_koma_20,hangisi_tiz,2_koma,2,ikinci,ikinci
+2_koma_21,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_21,ayni_mi_farkli_mi,2_koma,2,farklı,aynı
+2_koma_21,hangisi_tiz,2_koma,1,birinci,ikinci
+2_koma_21,hangisi_tiz,2_koma,2,birinci,cevap yok
+2_koma_22,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_22,ayni_mi_farkli_mi,2_koma,2,farklı,farklı
+2_koma_22,hangisi_tiz,2_koma,1,birinci,ikinci
+2_koma_22,hangisi_tiz,2_koma,2,birinci,ikinci
+2_koma_23,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_23,ayni_mi_farkli_mi,2_koma,2,farklı,aynı
+2_koma_23,hangisi_tiz,2_koma,1,ikinci,ikinci
+2_koma_23,hangisi_tiz,2_koma,2,ikinci,cevap yok
+2_koma_24,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_24,ayni_mi_farkli_mi,2_koma,2,farklı,aynı
+2_koma_24,hangisi_tiz,2_koma,1,birinci,ikinci
+2_koma_24,hangisi_tiz,2_koma,2,birinci,cevap yok
+2_koma_25,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_25,ayni_mi_farkli_mi,2_koma,2,farklı,farklı
+2_koma_25,hangisi_tiz,2_koma,1,birinci,ikinci
+2_koma_25,hangisi_tiz,2_koma,2,birinci,ikinci
+2_koma_26,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_26,ayni_mi_farkli_mi,2_koma,2,farklı,aynı
+2_koma_26,hangisi_tiz,2_koma,1,ikinci,ikinci
+2_koma_26,hangisi_tiz,2_koma,2,ikinci,cevap yok
+2_koma_27,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_27,ayni_mi_farkli_mi,2_koma,2,farklı,farklı
+2_koma_27,hangisi_tiz,2_koma,1,ikinci,ikinci
+2_koma_27,hangisi_tiz,2_koma,2,ikinci,ikinci
+2_koma_28,ayni_mi_farkli_mi,2_koma,1,farklı,aynı
+2_koma_28,ayni_mi_farkli_mi,2_koma,2,farklı,farklı
+2_koma_28,hangisi_tiz,2_koma,1,birinci,ikinci
+2_koma_28,hangisi_tiz,2_koma,2,birinci,ikinci
+2_koma_29,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_29,ayni_mi_farkli_mi,2_koma,2,farklı,aynı
+2_koma_29,hangisi_tiz,2_koma,1,ikinci,ikinci
+2_koma_29,hangisi_tiz,2_koma,2,ikinci,cevap yok
+2_koma_30,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_30,ayni_mi_farkli_mi,2_koma,2,farklı,farklı
+2_koma_30,hangisi_tiz,2_koma,1,ikinci,ikinci
+2_koma_30,hangisi_tiz,2_koma,2,ikinci,cevap yok
+2_koma_31,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_31,ayni_mi_farkli_mi,2_koma,2,farklı,aynı
+2_koma_31,hangisi_tiz,2_koma,1,birinci,ikinci
+2_koma_31,hangisi_tiz,2_koma,2,birinci,cevap yok
+2_koma_32,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_32,ayni_mi_farkli_mi,2_koma,2,farklı,aynı
+2_koma_32,hangisi_tiz,2_koma,1,ikinci,ikinci
+2_koma_32,hangisi_tiz,2_koma,2,ikinci,cevap yok
+2_koma_33,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_33,ayni_mi_farkli_mi,2_koma,2,farklı,farklı
+2_koma_33,hangisi_tiz,2_koma,1,ikinci,ikinci
+2_koma_33,hangisi_tiz,2_koma,2,ikinci,ikinci
+2_koma_34,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_34,ayni_mi_farkli_mi,2_koma,2,farklı,aynı
+2_koma_34,hangisi_tiz,2_koma,1,birinci,ikinci
+2_koma_34,hangisi_tiz,2_koma,2,birinci,cevap yok
+2_koma_35,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_35,ayni_mi_farkli_mi,2_koma,2,farklı,farklı
+2_koma_35,hangisi_tiz,2_koma,1,birinci,ikinci
+2_koma_35,hangisi_tiz,2_koma,2,birinci,ikinci
+2_koma_36,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_36,ayni_mi_farkli_mi,2_koma,2,farklı,farklı
+2_koma_36,hangisi_tiz,2_koma,1,ikinci,ikinci
+2_koma_36,hangisi_tiz,2_koma,2,ikinci,ikinci
+2_koma_37,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_37,ayni_mi_farkli_mi,2_koma,2,farklı,aynı
+2_koma_37,hangisi_tiz,2_koma,1,birinci,ikinci
+2_koma_37,hangisi_tiz,2_koma,2,birinci,cevap yok
+2_koma_38,ayni_mi_farkli_mi,2_koma,1,farklı,aynı
+2_koma_38,ayni_mi_farkli_mi,2_koma,2,farklı,farklı
+2_koma_38,hangisi_tiz,2_koma,1,birinci,ikinci
+2_koma_38,hangisi_tiz,2_koma,2,birinci,ikinci
+2_koma_39,ayni_mi_farkli_mi,2_koma,1,farklı,farklı
+2_koma_39,ayni_mi_farkli_mi,2_koma,2,farklı,aynı
+2_koma_39,hangisi_tiz,2_koma,1,ikinci,ikinci
+2_koma_39,hangisi_tiz,2_koma,2,ikinci,cevap yok
+1_koma_00,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_00,ayni_mi_farkli_mi,1_koma,2,farklı,aynı
+1_koma_00,hangisi_tiz,1_koma,1,ikinci,ikinci
+1_koma_00,hangisi_tiz,1_koma,2,ikinci,cevap yok
+1_koma_01,ayni_mi_farkli_mi,1_koma,1,farklı,aynı
+1_koma_01,ayni_mi_farkli_mi,1_koma,2,farklı,farklı
+1_koma_01,hangisi_tiz,1_koma,1,ikinci,ikinci
+1_koma_01,hangisi_tiz,1_koma,2,ikinci,ikinci
+1_koma_02,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_02,ayni_mi_farkli_mi,1_koma,2,farklı,aynı
+1_koma_02,hangisi_tiz,1_koma,1,birinci,ikinci
+1_koma_02,hangisi_tiz,1_koma,2,birinci,cevap yok
+1_koma_03,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_03,ayni_mi_farkli_mi,1_koma,2,farklı,farklı
+1_koma_03,hangisi_tiz,1_koma,1,birinci,ikinci
+1_koma_03,hangisi_tiz,1_koma,2,birinci,ikinci
+1_koma_04,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_04,ayni_mi_farkli_mi,1_koma,2,farklı,farklı
+1_koma_04,hangisi_tiz,1_koma,1,ikinci,ikinci
+1_koma_04,hangisi_tiz,1_koma,2,ikinci,ikinci
+1_koma_05,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_05,ayni_mi_farkli_mi,1_koma,2,farklı,aynı
+1_koma_05,hangisi_tiz,1_koma,1,birinci,ikinci
+1_koma_05,hangisi_tiz,1_koma,2,birinci,cevap yok
+1_koma_06,ayni_mi_farkli_mi,1_koma,1,farklı,aynı
+1_koma_06,ayni_mi_farkli_mi,1_koma,2,farklı,farklı
+1_koma_06,hangisi_tiz,1_koma,1,birinci,ikinci
+1_koma_06,hangisi_tiz,1_koma,2,birinci,ikinci
+1_koma_07,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_07,ayni_mi_farkli_mi,1_koma,2,farklı,aynı
+1_koma_07,hangisi_tiz,1_koma,1,ikinci,ikinci
+1_koma_07,hangisi_tiz,1_koma,2,ikinci,cevap yok
+1_koma_08,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_08,ayni_mi_farkli_mi,1_koma,2,farklı,aynı
+1_koma_08,hangisi_tiz,1_koma,1,birinci,ikinci
+1_koma_08,hangisi_tiz,1_koma,2,birinci,cevap yok
+1_koma_09,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_09,ayni_mi_farkli_mi,1_koma,2,farklı,farklı
+1_koma_09,hangisi_tiz,1_koma,1,birinci,ikinci
+1_koma_09,hangisi_tiz,1_koma,2,birinci,ikinci
+1_koma_10,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_10,ayni_mi_farkli_mi,1_koma,2,farklı,aynı
+1_koma_10,hangisi_tiz,1_koma,1,ikinci,ikinci
+1_koma_10,hangisi_tiz,1_koma,2,ikinci,cevap yok
+1_koma_11,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_11,ayni_mi_farkli_mi,1_koma,2,farklı,farklı
+1_koma_11,hangisi_tiz,1_koma,1,ikinci,ikinci
+1_koma_11,hangisi_tiz,1_koma,2,ikinci,ikinci
+1_koma_12,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_12,ayni_mi_farkli_mi,1_koma,2,farklı,farklı
+1_koma_12,hangisi_tiz,1_koma,1,birinci,ikinci
+1_koma_12,hangisi_tiz,1_koma,2,birinci,ikinci
+1_koma_13,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_13,ayni_mi_farkli_mi,1_koma,2,farklı,aynı
+1_koma_13,hangisi_tiz,1_koma,1,ikinci,ikinci
+1_koma_13,hangisi_tiz,1_koma,2,ikinci,cevap yok
+1_koma_14,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_14,ayni_mi_farkli_mi,1_koma,2,farklı,farklı
+1_koma_14,hangisi_tiz,1_koma,1,ikinci,ikinci
+1_koma_14,hangisi_tiz,1_koma,2,ikinci,ikinci
+1_koma_15,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_15,ayni_mi_farkli_mi,1_koma,2,farklı,aynı
+1_koma_15,hangisi_tiz,1_koma,1,birinci,ikinci
+1_koma_15,hangisi_tiz,1_koma,2,birinci,cevap yok
+1_koma_16,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_16,ayni_mi_farkli_mi,1_koma,2,farklı,aynı
+1_koma_16,hangisi_tiz,1_koma,1,ikinci,ikinci
+1_koma_16,hangisi_tiz,1_koma,2,ikinci,cevap yok
+1_koma_17,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_17,ayni_mi_farkli_mi,1_koma,2,farklı,farklı
+1_koma_17,hangisi_tiz,1_koma,1,ikinci,ikinci
+1_koma_17,hangisi_tiz,1_koma,2,ikinci,ikinci
+1_koma_18,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_18,ayni_mi_farkli_mi,1_koma,2,farklı,aynı
+1_koma_18,hangisi_tiz,1_koma,1,birinci,ikinci
+1_koma_18,hangisi_tiz,1_koma,2,birinci,cevap yok
+1_koma_19,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_19,ayni_mi_farkli_mi,1_koma,2,farklı,farklı
+1_koma_19,hangisi_tiz,1_koma,1,birinci,ikinci
+1_koma_19,hangisi_tiz,1_koma,2,birinci,ikinci
+1_koma_20,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_20,ayni_mi_farkli_mi,1_koma,2,farklı,farklı
+1_koma_20,hangisi_tiz,1_koma,1,ikinci,ikinci
+1_koma_20,hangisi_tiz,1_koma,2,ikinci,ikinci
+1_koma_21,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_21,ayni_mi_farkli_mi,1_koma,2,farklı,aynı
+1_koma_21,hangisi_tiz,1_koma,1,birinci,ikinci
+1_koma_21,hangisi_tiz,1_koma,2,birinci,cevap yok
+1_koma_22,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_22,ayni_mi_farkli_mi,1_koma,2,farklı,farklı
+1_koma_22,hangisi_tiz,1_koma,1,birinci,ikinci
+1_koma_22,hangisi_tiz,1_koma,2,birinci,ikinci
+1_koma_23,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_23,ayni_mi_farkli_mi,1_koma,2,farklı,aynı
+1_koma_23,hangisi_tiz,1_koma,1,ikinci,ikinci
+1_koma_23,hangisi_tiz,1_koma,2,ikinci,cevap yok
+1_koma_24,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_24,ayni_mi_farkli_mi,1_koma,2,farklı,aynı
+1_koma_24,hangisi_tiz,1_koma,1,birinci,ikinci
+1_koma_24,hangisi_tiz,1_koma,2,birinci,cevap yok
+1_koma_25,ayni_mi_farkli_mi,1_koma,1,farklı,aynı
+1_koma_25,ayni_mi_farkli_mi,1_koma,2,farklı,farklı
+1_koma_25,hangisi_tiz,1_koma,1,birinci,ikinci
+1_koma_25,hangisi_tiz,1_koma,2,birinci,ikinci
+1_koma_26,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_26,ayni_mi_farkli_mi,1_koma,2,farklı,aynı
+1_koma_26,hangisi_tiz,1_koma,1,ikinci,ikinci
+1_koma_26,hangisi_tiz,1_koma,2,ikinci,cevap yok
+1_koma_27,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_27,ayni_mi_farkli_mi,1_koma,2,farklı,farklı
+1_koma_27,hangisi_tiz,1_koma,1,ikinci,ikinci
+1_koma_27,hangisi_tiz,1_koma,2,ikinci,ikinci
+1_koma_28,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_28,ayni_mi_farkli_mi,1_koma,2,farklı,farklı
+1_koma_28,hangisi_tiz,1_koma,1,birinci,ikinci
+1_koma_28,hangisi_tiz,1_koma,2,birinci,ikinci
+1_koma_29,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_29,ayni_mi_farkli_mi,1_koma,2,farklı,aynı
+1_koma_29,hangisi_tiz,1_koma,1,ikinci,ikinci
+1_koma_29,hangisi_tiz,1_koma,2,ikinci,cevap yok
+1_koma_30,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_30,ayni_mi_farkli_mi,1_koma,2,farklı,farklı
+1_koma_30,hangisi_tiz,1_koma,1,ikinci,ikinci
+1_koma_30,hangisi_tiz,1_koma,2,ikinci,ikinci
+1_koma_31,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_31,ayni_mi_farkli_mi,1_koma,2,farklı,aynı
+1_koma_31,hangisi_tiz,1_koma,1,birinci,ikinci
+1_koma_31,hangisi_tiz,1_koma,2,birinci,cevap yok
+1_koma_32,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_32,ayni_mi_farkli_mi,1_koma,2,farklı,aynı
+1_koma_32,hangisi_tiz,1_koma,1,ikinci,ikinci
+1_koma_32,hangisi_tiz,1_koma,2,ikinci,ikinci
+1_koma_33,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_33,ayni_mi_farkli_mi,1_koma,2,farklı,farklı
+1_koma_33,hangisi_tiz,1_koma,1,ikinci,ikinci
+1_koma_33,hangisi_tiz,1_koma,2,ikinci,ikinci
+1_koma_34,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_34,ayni_mi_farkli_mi,1_koma,2,farklı,aynı
+1_koma_34,hangisi_tiz,1_koma,1,birinci,ikinci
+1_koma_34,hangisi_tiz,1_koma,2,birinci,cevap yok
+1_koma_35,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_35,ayni_mi_farkli_mi,1_koma,2,farklı,farklı
+1_koma_35,hangisi_tiz,1_koma,1,birinci,ikinci
+1_koma_35,hangisi_tiz,1_koma,2,birinci,ikinci
+1_koma_36,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_36,ayni_mi_farkli_mi,1_koma,2,farklı,farklı
+1_koma_36,hangisi_tiz,1_koma,1,ikinci,ikinci
+1_koma_36,hangisi_tiz,1_koma,2,ikinci,ikinci
+1_koma_37,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_37,ayni_mi_farkli_mi,1_koma,2,farklı,aynı
+1_koma_37,hangisi_tiz,1_koma,1,birinci,ikinci
+1_koma_37,hangisi_tiz,1_koma,2,birinci,cevap yok
+1_koma_38,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_38,ayni_mi_farkli_mi,1_koma,2,farklı,farklı
+1_koma_38,hangisi_tiz,1_koma,1,birinci,ikinci
+1_koma_38,hangisi_tiz,1_koma,2,birinci,ikinci
+1_koma_39,ayni_mi_farkli_mi,1_koma,1,farklı,farklı
+1_koma_39,ayni_mi_farkli_mi,1_koma,2,farklı,aynı
+1_koma_39,hangisi_tiz,1_koma,1,ikinci,ikinci
+1_koma_39,hangisi_tiz,1_koma,2,ikinci,cevap yok
+fark_yok_00,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_00,ayni_mi_farkli_mi,fark_yok,2,aynı,aynı
+fark_yok_01,ayni_mi_farkli_mi,fark_yok,1,aynı,aynı
+fark_yok_01,ayni_mi_farkli_mi,fark_yok,2,aynı,farklı
+fark_yok_02,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_02,ayni_mi_farkli_mi,fark_yok,2,aynı,aynı
+fark_yok_03,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_03,ayni_mi_farkli_mi,fark_yok,2,aynı,farklı
+fark_yok_04,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_04,ayni_mi_farkli_mi,fark_yok,2,aynı,farklı
+fark_yok_05,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_05,ayni_mi_farkli_mi,fark_yok,2,aynı,aynı
+fark_yok_06,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_06,ayni_mi_farkli_mi,fark_yok,2,aynı,farklı
+fark_yok_07,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_07,ayni_mi_farkli_mi,fark_yok,2,aynı,aynı
+fark_yok_08,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_08,ayni_mi_farkli_mi,fark_yok,2,aynı,aynı
+fark_yok_09,ayni_mi_farkli_mi,fark_yok,1,aynı,aynı
+fark_yok_09,ayni_mi_farkli_mi,fark_yok,2,aynı,farklı
+fark_yok_10,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_10,ayni_mi_farkli_mi,fark_yok,2,aynı,aynı
+fark_yok_11,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_11,ayni_mi_farkli_mi,fark_yok,2,aynı,farklı
+fark_yok_12,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_12,ayni_mi_farkli_mi,fark_yok,2,aynı,farklı
+fark_yok_13,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_13,ayni_mi_farkli_mi,fark_yok,2,aynı,aynı
+fark_yok_14,ayni_mi_farkli_mi,fark_yok,1,aynı,aynı
+fark_yok_14,ayni_mi_farkli_mi,fark_yok,2,aynı,farklı
+fark_yok_15,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_15,ayni_mi_farkli_mi,fark_yok,2,aynı,aynı
+fark_yok_16,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_16,ayni_mi_farkli_mi,fark_yok,2,aynı,aynı
+fark_yok_17,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_17,ayni_mi_farkli_mi,fark_yok,2,aynı,farklı
+fark_yok_18,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_18,ayni_mi_farkli_mi,fark_yok,2,aynı,aynı
+fark_yok_19,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_19,ayni_mi_farkli_mi,fark_yok,2,aynı,farklı
+fark_yok_20,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_20,ayni_mi_farkli_mi,fark_yok,2,aynı,farklı
+fark_yok_21,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_21,ayni_mi_farkli_mi,fark_yok,2,aynı,aynı
+fark_yok_22,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_22,ayni_mi_farkli_mi,fark_yok,2,aynı,farklı
+fark_yok_23,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_23,ayni_mi_farkli_mi,fark_yok,2,aynı,aynı
+fark_yok_24,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_24,ayni_mi_farkli_mi,fark_yok,2,aynı,aynı
+fark_yok_25,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_25,ayni_mi_farkli_mi,fark_yok,2,aynı,farklı
+fark_yok_26,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_26,ayni_mi_farkli_mi,fark_yok,2,aynı,aynı
+fark_yok_27,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_27,ayni_mi_farkli_mi,fark_yok,2,aynı,farklı
+fark_yok_28,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_28,ayni_mi_farkli_mi,fark_yok,2,aynı,farklı
+fark_yok_29,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_29,ayni_mi_farkli_mi,fark_yok,2,aynı,aynı
+fark_yok_30,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_30,ayni_mi_farkli_mi,fark_yok,2,aynı,farklı
+fark_yok_31,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_31,ayni_mi_farkli_mi,fark_yok,2,aynı,aynı
+fark_yok_32,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_32,ayni_mi_farkli_mi,fark_yok,2,aynı,aynı
+fark_yok_33,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_33,ayni_mi_farkli_mi,fark_yok,2,aynı,farklı
+fark_yok_34,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_34,ayni_mi_farkli_mi,fark_yok,2,aynı,aynı
+fark_yok_35,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_35,ayni_mi_farkli_mi,fark_yok,2,aynı,farklı
+fark_yok_36,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_36,ayni_mi_farkli_mi,fark_yok,2,aynı,farklı
+fark_yok_37,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_37,ayni_mi_farkli_mi,fark_yok,2,aynı,aynı
+fark_yok_38,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_38,ayni_mi_farkli_mi,fark_yok,2,aynı,farklı
+fark_yok_39,ayni_mi_farkli_mi,fark_yok,1,aynı,farklı
+fark_yok_39,ayni_mi_farkli_mi,fark_yok,2,aynı,aynı
